@@ -2,10 +2,6 @@
 
 A tiny, no-install tool for making clean **A5 landscape price / offer cards** for a shop shelf, counter, or window — then printing them, one product per sheet. It runs entirely in your browser from a single HTML file. No server, no build step, no sign-up, no tracking.
 
-![Sample printed offer card](docs/sample-card.png)
-
-> The image above is an example of the printed output (product name, item code, big price, VAT note).
-
 ---
 
 ## Why this exists
